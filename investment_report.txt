@@ -1,0 +1,6 @@
+Stock Portfolio Report
+=============================
+
+AMZN : 4 x 145 = 580
+
+Total Investment = 580
